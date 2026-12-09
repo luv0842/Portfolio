@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luv Goswami – Web Developer Portfolio</title>
+<meta name="claude:search" content="Personal portfolio page of Luv Goswami, a BCA student and aspiring web developer. Shows an about section, technical skills, a hospital management system project, education and contact links. Clean single-page developer portfolio with light and dark themes.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f5f7fb; --surface:#ffffff; --text:#14202e; --muted:#5a6878; --line:#d9e0ea; --accent:#2457d6; --accent-ink:#ffffff; --chip:#e7eefc;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1621; --surface:#172131; --text:#e8eef7; --muted:#9fb0c4; --line:#2a3850; --accent:#7ea4ff; --accent-ink:#0f1621; --chip:#22314a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1621; --surface:#172131; --text:#e8eef7; --muted:#9fb0c4; --line:#2a3850; --accent:#7ea4ff; --accent-ink:#0f1621; --chip:#22314a;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.65;font-size:1rem}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 1.25rem}
+header.top{padding:1rem 0;border-bottom:1px solid var(--line);background:var(--surface)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.2px}
+nav a{margin-left:1rem;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--accent)}
+.hero{padding:3.5rem 0 2.5rem}
+.hero h1{font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.1;margin:0 0 .6rem;font-family:Georgia,"Times New Roman",serif;font-weight:700}
+.hero p.role{font-size:1.15rem;color:var(--muted);margin:0 0 1.2rem}
+.hero p.intro{max-width:60ch;margin:0 0 1.6rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent);background:transparent}
+section{padding:2rem 0;border-top:1px solid var(--line)}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.6rem;margin:0 0 1rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
+.skills h3{font-size:1rem;margin:0 0 .5rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{background:var(--chip);padding:.25rem .7rem;border-radius:999px;font-size:.9rem}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.4rem}
+.project h3{margin:0 0 .6rem;font-size:1.2rem}
+.project ul{margin:0 0 1rem;padding-left:1.2rem}
+.edu p{margin:.15rem 0}
+.muted{color:var(--muted)}
+.contact a{display:block;margin:.3rem 0}
+footer{padding:2rem 0;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:480px){nav a{margin-left:.7rem}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="brand">Luv Goswami</span>
+    <nav aria-label="Sections">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Luv Goswami</h1>
+    <p class="role">BCA student and aspiring web developer</p>
+    <p class="intro">I’m a BCA student at Amity University Madhya Pradesh looking for a web development internship. I build with HTML, CSS and JavaScript, work with MySQL and MongoDB, and I’m learning Node.js and React to build real projects.</p>
+    <div class="btns">
+      <a class="btn primary" href="#contact">Get in touch</a>
+      <a class="btn ghost" href="https://github.com/luv0842" target="_blank" rel="noopener">View GitHub</a>
+    </div>
+  </div>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Web</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div></div>
+      <div><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">MongoDB</span></div></div>
+      <div><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">C++</span></div></div>
+      <div><h3>Concepts</h3><div class="chips"><span class="chip">OOP</span><span class="chip">Problem solving</span></div></div>
+    </div>
+    <p class="muted" style="margin-top:1.2rem">Currently learning: Node.js and React.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <h3>Medicore Advanced Hospital Management System</h3>
+      <ul>
+        <li>Keeps patient, doctor and appointment records organised in one place.</li>
+        <li>Built to reduce manual paperwork and make hospital information quicker to find and update.</li>
+      </ul>
+      <a class="btn ghost" href="https://github.com/luv0842" target="_blank" rel="noopener">See code on GitHub</a>
+    </article>
+  </section>
+
+  <section id="education" class="edu">
+    <h2>Education</h2>
+    <p><strong>Bachelor of Computer Applications (BCA)</strong></p>
+    <p>Amity Institute of Technology, Amity University Madhya Pradesh</p>
+    <p class="muted">Expected graduation: 2027</p>
+    <p style="margin-top:1rem"><strong>Certification:</strong> Forage Software Engineering Job Simulation, June 2026</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Open to web development internships. Reach me here:</p>
+    <a href="mailto:luv867794@gmail.com">luv867794@gmail.com</a>
+    <a href="https://github.com/luv0842" target="_blank" rel="noopener">github.com/luv0842</a>
+    <a href="https://linkedin.com/in/luv-goswami-5325b5337" target="_blank" rel="noopener">linkedin.com/in/luv-goswami-5325b5337</a>
+  </section>
+</main>
+
+<footer>© 2026 Luv Goswami</footer>
+</body>
+</html>
